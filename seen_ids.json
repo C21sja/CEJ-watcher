@@ -666,7 +666,7 @@
   "__meta__:baseline:Taurus": "complete",
   "__meta__:baseline:Brikk": "complete",
   "__meta__:readiness:readiness:kobenhavn-dk-origin-review": {
-    "signature": "b89417c92eccf1da23b12d3640b587f2423a963c90cea01b7ba2f50575564b28",
+    "signature": "c77499436f53ae37d4616f660f0cf12363023b913090bc1241b162c5c93b6ff8",
     "registration_closed": false,
     "signals": [
       "home.dk:cooperative_sale:home.dk:1020001269",
@@ -677,7 +677,6 @@
       "www.akutbolig.dk:rent:akutbolig.dk:649115",
       "www.akutbolig.dk:rent:akutbolig.dk:698198",
       "www.akutbolig.dk:rent:akutbolig.dk:702335",
-      "www.akutbolig.dk:rent:akutbolig.dk:725313",
       "www.brikk.dk:cooperative_sale:brikk.dk:redirect",
       "www.nybolig.dk:cooperative_sale:nybolig.dk:property.action"
     ]
@@ -1277,8 +1276,8 @@
   "propstep:66f06a1335db520e6cd59578": "Reserved",
   "__meta__:listing:70eea50c792b1dee2c755a9eac8c1fd4096ff53ce49b6acce4e54b45c58f66a8": "Reserved",
   "propstep:66f06a1487dbc9256816b003": "Reserved",
-  "__meta__:listing:e7e255760878fa2442509cd0b5127ac0732ad56d3b2c7ffa27ff943a5d5470fe": "Reserved",
-  "propstep:67f64fc9bba3eb36eeb1c130": "Reserved",
+  "__meta__:listing:e7e255760878fa2442509cd0b5127ac0732ad56d3b2c7ffa27ff943a5d5470fe": "Available",
+  "propstep:67f64fc9bba3eb36eeb1c130": "Available",
   "__meta__:listing:9bcd1be76a7ec22b965e7e8d7387b4293c633d6afa152cf00a30f53b5ceb615e": "Reserved",
   "propstep:6ae092056bae9183a78bf4db": "Reserved",
   "__meta__:listing:3348b99d3759135146d38a9c7cc0f0dad08b37a900b77d0d5824bb9bc822319d": "Available",
@@ -1389,5 +1388,19 @@
   "__meta__:listing:eb5a1450b4c3e87ba3c47c18a82c2340eb0d2165c904cacfef60c34a1fad4927": "Reserved",
   "propstep:67f64fccbba3eb36eeb1c1cb": "Reserved",
   "__meta__:listing:038a5cf8ab6f13f865e0bb81e91f62c9f537810778e0353d0b4ac8a4abaf47bf": "Available",
-  "propstep:6b094ee99d67f4cd1c8aefb8": "Available"
+  "propstep:6b094ee99d67f4cd1c8aefb8": "Available",
+  "__meta__:listing:4e24df0a24699fd33ca703cc1f33a405630055abbcdd11aac783c46e2111d9e0": "Available",
+  "lejeboligmaegleren:19790": "Available",
+  "__meta__:listing:2bf0518f827c5cd5dc2b7659571164e64df172466f8965a5bff6fe74e0c2061b": "Available",
+  "lejeboligmaegleren:20171": "Available",
+  "__meta__:listing:c1f19a47bd21b5115ff48f7b81aa30205b211b39296da5d00fe1448d6d0f3c1e": "Available",
+  "lejeboligmaegleren:19903": "Available",
+  "__meta__:listing:ff8127bb84b6f5c0799868238963d96337a505080fd543141b85b441feefdf05": "Available",
+  "lejeboligmaegleren:20107": "Available",
+  "__meta__:listing:ac8c620e5f7fe6f3209f0c0d602a2c2ac22a072ff03f9878ff2ebb8095afe751": "Available",
+  "lejeboligmaegleren:19904": "Available",
+  "__meta__:listing:179eb86677482c31b71bb8adaa446d8de22e00bb442394ca2fe29edd5e93c591": "Available",
+  "lejeboligmaegleren:19962": "Available",
+  "__meta__:listing:8b78fc238e337cb912bbaf22dc9eafaff0beefb2023ad89c05152e0b0bca6afe": "Available",
+  "lejeboligmaegleren:20140": "Available"
 }
