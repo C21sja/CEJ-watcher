@@ -49,7 +49,7 @@
   "propstep:64c0ef458f8ff90a4a0dba1a": "Rented",
   "propstep:64c0ef458f8ff90a4a0dba02": "Reserved",
   "propstep:68d3eb28a8541d5070e85bb9": "Reserved",
-  "propstep:68d3eb28a8541d5070e85bbd": "Reserved",
+  "propstep:68d3eb28a8541d5070e85bbd": "Available",
   "propstep:68d3eb28a8541d5070e85bbf": "Reserved",
   "propstep:68d3eb28a8541d5070e85bc7": "Reserved",
   "propstep:68d3eb29a8541d5070e85be2": "Reserved",
@@ -1406,5 +1406,6 @@
   "lejeboligmaegleren:20140": "Available",
   "__meta__:listing:6600d442057c3e70eb6e78e0f3cb4b584c501f4d7b6ec7ee1b1bf7047f136132": "Available",
   "__meta__:listing:e9beb614f0b6453392a7545a2ba6583471b758f107b3b54b70f4f0d5b08fb2e8": "Available",
-  "norhjem:/ejendomme/h-c-oersteds-vej/h-c-oersteds-vej-63-4-doer-3/": "Available"
+  "norhjem:/ejendomme/h-c-oersteds-vej/h-c-oersteds-vej-63-4-doer-3/": "Available",
+  "__meta__:listing:d5814d1f8a8164eccf7ed3a2acf79a3d52cdf28add6d7c5c90ba849dbde8cf6f": "Available"
 }
