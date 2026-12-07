@@ -903,8 +903,8 @@
   "propstep:68d3eb2da8541d5070e85d66": "Available",
   "__meta__:listing:8db52abb26ede41b294a9824e0f6f8cc500dde016c57f9aed28e6d1e9c423dc6": "Reserved",
   "propstep:68d3eb2da8541d5070e85d6c": "Reserved",
-  "__meta__:listing:d8c08ff8e633cf497d6201c7dc08d955acffbe7a8d23724cef241eeb210f25dd": "Available",
-  "propstep:68d3eb2da8541d5070e85d57": "Available",
+  "__meta__:listing:d8c08ff8e633cf497d6201c7dc08d955acffbe7a8d23724cef241eeb210f25dd": "Reserved",
+  "propstep:68d3eb2da8541d5070e85d57": "Reserved",
   "__meta__:listing:ab9858c85a0fd995fd88a80e481cb68f9c950e10c9e2a04dbff4ef6d8d02bd9e": "Reserved",
   "propstep:68d3eb2ca8541d5070e85d03": "Reserved",
   "__meta__:listing:20b8ab8ddb7c05cb3008f322f23f6e2212cbde98147bdbecc06db7aa12b599ee": "Reserved",
@@ -1408,5 +1408,7 @@
   "__meta__:listing:6600d442057c3e70eb6e78e0f3cb4b584c501f4d7b6ec7ee1b1bf7047f136132": "Available",
   "__meta__:listing:e9beb614f0b6453392a7545a2ba6583471b758f107b3b54b70f4f0d5b08fb2e8": "Available",
   "norhjem:/ejendomme/h-c-oersteds-vej/h-c-oersteds-vej-63-4-doer-3/": "Available",
-  "__meta__:listing:d5814d1f8a8164eccf7ed3a2acf79a3d52cdf28add6d7c5c90ba849dbde8cf6f": "Available"
+  "__meta__:listing:d5814d1f8a8164eccf7ed3a2acf79a3d52cdf28add6d7c5c90ba849dbde8cf6f": "Available",
+  "__meta__:listing:8dc136b6ee85bb27c256a7bd860ae6e1f622658c352599655db976c69a0d59b6": "Available",
+  "propstep:6b0e96f10bd20c2ec197895b": "Available"
 }
