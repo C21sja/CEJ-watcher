@@ -518,7 +518,7 @@
   "propstep:67f64fcabba3eb36eeb1c16e": "Reserved",
   "propstep:6a1fe6fabaa793591089554f": "Reserved",
   "sweethomes:2348328": "Rented",
-  "propstep:696a3c157bfa6a3e19841d16": "Available",
+  "propstep:696a3c157bfa6a3e19841d16": "Reserved",
   "propstep:696a3abebf5b1f79d15a2bcf": "Reserved",
   "sweethomes:2224458": "Rented",
   "sweethomes:2215390": "Rented",
@@ -1371,7 +1371,7 @@
   "propstep:6864327636d031023c68c6d2": "Available",
   "__meta__:listing:7054195489b516a67fce1dd69e7cd0b11cc469291393f6dee3b7b292049cb6f5": "Available",
   "taurus:28950": "Available",
-  "__meta__:listing:cf2486b5c38defc4211ef7485740860303980ea90a63c536ad23ed3c99f55d35": "Available",
+  "__meta__:listing:cf2486b5c38defc4211ef7485740860303980ea90a63c536ad23ed3c99f55d35": "Reserved",
   "__meta__:listing:6783def9cfddb99e6b78284574898a46ca808ee0f547df33a8a83b218e61a523": "Available",
   "propstep:696a3bb07bfa6a3e1984124f": "Available",
   "__meta__:listing:24e053279f23656b3378eb6836471578aeaa12056d2a068f0d7813c8130ef368": "Available",
@@ -1412,5 +1412,9 @@
   "__meta__:listing:8dc136b6ee85bb27c256a7bd860ae6e1f622658c352599655db976c69a0d59b6": "Available",
   "propstep:6b0e96f10bd20c2ec197895b": "Available",
   "__meta__:listing:5c36e54a6b1102b4db3a04f64366b621e52f7518eb0febc3f82851f46c7baa43": "Available",
-  "propstep:64c0ef458f8ff90a4a0dba16": "Available"
+  "propstep:64c0ef458f8ff90a4a0dba16": "Available",
+  "__meta__:listing:3f1a2c7bc7b1872d59350719d7690ca85629851e3e13ba711bdf09c633683ab7": "Available",
+  "propstep:696a3bf67bfa6a3e19841b31": "Available",
+  "__meta__:listing:0990a3b9d535bc16361837d0adc09aba035dc135efb5e9031445a7ca69f9bed2": "Available",
+  "propstep:6908baf37ff4b306307d04c8": "Available"
 }
