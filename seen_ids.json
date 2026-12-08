@@ -666,7 +666,7 @@
   "__meta__:baseline:Taurus": "complete",
   "__meta__:baseline:Brikk": "complete",
   "__meta__:readiness:readiness:kobenhavn-dk-origin-review": {
-    "signature": "649d114ef430ed52b40a593ac68ae0b7df365d599a2f3670f39ec139c7b7e7d9",
+    "signature": "a0b841c5c45632599a27d52ee6fd16fba49b14ac1d318ce73c67b605bf55db91",
     "registration_closed": false,
     "signals": [
       "home.dk:cooperative_sale:home.dk:1020001269",
@@ -677,8 +677,8 @@
       "www.akutbolig.dk:rent:akutbolig.dk:649115",
       "www.akutbolig.dk:rent:akutbolig.dk:698198",
       "www.akutbolig.dk:rent:akutbolig.dk:702335",
-      "www.akutbolig.dk:rent:akutbolig.dk:725313",
       "www.akutbolig.dk:rent:akutbolig.dk:729549",
+      "www.akutbolig.dk:rent:akutbolig.dk:730454",
       "www.brikk.dk:cooperative_sale:brikk.dk:redirect",
       "www.nybolig.dk:cooperative_sale:nybolig.dk:property.action"
     ]
@@ -854,15 +854,15 @@
   "propstep:64c0ef458f8ff90a4a0dba1c": "Available",
   "__meta__:listing:17f2489369b160f6ca738d444c5348d4a85f99e4bbfe29306edb31f2618edd75": "Reserved",
   "propstep:67f64fcbbba3eb36eeb1c1a4": "Reserved",
-  "__meta__:listing:3648055c388f635e0bada46ed5c377db1818833d9555cf9954855975ca2625af": "Available",
-  "propstep:67f64fcbbba3eb36eeb1c19f": "Available",
+  "__meta__:listing:3648055c388f635e0bada46ed5c377db1818833d9555cf9954855975ca2625af": "Reserved",
+  "propstep:67f64fcbbba3eb36eeb1c19f": "Reserved",
   "6e8ee0ee520748a28de22e22e084a720": "Reserved",
   "e6d4d57f8760241a03fba8965288f2af": "Reserved",
   "taurus:27296": "Reserved",
   "__meta__:listing:dfa2b17e6c019ca65a8f9f02ffec65d217290a2063d586d8d51ec58be1a66f0c": "Available",
   "propstep:68d3eb2aa8541d5070e85c47": "Available",
-  "__meta__:listing:1dbf7f7c0f15f7a61c1058f3ef17f02f888c26af6054bee90b70c4364230879a": "Available",
-  "propstep:68d3eb2aa8541d5070e85c49": "Available",
+  "__meta__:listing:1dbf7f7c0f15f7a61c1058f3ef17f02f888c26af6054bee90b70c4364230879a": "Reserved",
+  "propstep:68d3eb2aa8541d5070e85c49": "Reserved",
   "__meta__:listing:22ff04f18396f059cb6e767af3f5b0a6ce4649f95378fd48792dfb97fcace79d": "Available",
   "propstep:68d3eb2aa8541d5070e85c4b": "Available",
   "__meta__:listing:f455f526258e7c3d40e029371912ed5102f0e1df785b11c8b86e94750ac7dd34": "Available",
@@ -1410,5 +1410,7 @@
   "norhjem:/ejendomme/h-c-oersteds-vej/h-c-oersteds-vej-63-4-doer-3/": "Available",
   "__meta__:listing:d5814d1f8a8164eccf7ed3a2acf79a3d52cdf28add6d7c5c90ba849dbde8cf6f": "Available",
   "__meta__:listing:8dc136b6ee85bb27c256a7bd860ae6e1f622658c352599655db976c69a0d59b6": "Available",
-  "propstep:6b0e96f10bd20c2ec197895b": "Available"
+  "propstep:6b0e96f10bd20c2ec197895b": "Available",
+  "__meta__:listing:5c36e54a6b1102b4db3a04f64366b621e52f7518eb0febc3f82851f46c7baa43": "Available",
+  "propstep:64c0ef458f8ff90a4a0dba16": "Available"
 }
