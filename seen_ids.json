@@ -428,7 +428,7 @@
   "propstep:68d3eb2ba8541d5070e85c8c": "Available",
   "propstep:68d3eb2ba8541d5070e85c8e": "Available",
   "propstep:68d3eb2ba8541d5070e85c90": "Reserved",
-  "propstep:68d3eb2ba8541d5070e85c92": "Available",
+  "propstep:68d3eb2ba8541d5070e85c92": "Reserved",
   "8a2298c96bdf4698b1bd0eaa17cf532f": "Reserved",
   "42ea0ea85daa42b99ae39059c74864d4": "Available",
   "cabf31c06618490d939022c2c3d7e5cb": "Reserved",
@@ -666,7 +666,7 @@
   "__meta__:baseline:Taurus": "complete",
   "__meta__:baseline:Brikk": "complete",
   "__meta__:readiness:readiness:kobenhavn-dk-origin-review": {
-    "signature": "a0b841c5c45632599a27d52ee6fd16fba49b14ac1d318ce73c67b605bf55db91",
+    "signature": "a656bffb4733b244768bf605df318b5bd1b2baaaab369b26bf26f6478f11d451",
     "registration_closed": false,
     "signals": [
       "home.dk:cooperative_sale:home.dk:1020001269",
@@ -678,7 +678,6 @@
       "www.akutbolig.dk:rent:akutbolig.dk:698198",
       "www.akutbolig.dk:rent:akutbolig.dk:702335",
       "www.akutbolig.dk:rent:akutbolig.dk:729549",
-      "www.akutbolig.dk:rent:akutbolig.dk:730454",
       "www.brikk.dk:cooperative_sale:brikk.dk:redirect",
       "www.nybolig.dk:cooperative_sale:nybolig.dk:property.action"
     ]
@@ -719,7 +718,7 @@
   "__meta__:listing:3fa3fc74eee14f0b2bf6ebeb95a678450f6f0e2979234eeede55aeb844b92e5c": "Available",
   "__meta__:listing:0dee46328301ffc1cec842074fde334b6ac1c6bbe33c651532abf52fdb0ae613": "Available",
   "__meta__:listing:b88ae06851c82ad13291023ac98a4e723e0afc1be894b0a5b5769404bca4dc28": "Available",
-  "__meta__:listing:0c44f1c775fd5186553f418298f55a3777ec64cb532f13b60faa88abb6889219": "Available",
+  "__meta__:listing:0c44f1c775fd5186553f418298f55a3777ec64cb532f13b60faa88abb6889219": "Reserved",
   "__meta__:listing:2591066ba78357ed807357591a52088e0741d1f8104ca30d96bba303e7f144e9": "Reserved",
   "__meta__:listing:6a1cc074313f4c980ccd60f9706728d54befac2421a5b56fb0abd760df2e0d9d": "Reserved",
   "__meta__:listing:52084c30724cb25bfc6f7557f8ac6e7745b63f37e55862dae72d441b78545616": "Reserved",
@@ -850,8 +849,8 @@
   "__meta__:listing:0de4679c08666544013f73a5643cafabd1cb44a0af0ed0ec6fe38f7fd85a72ed": "Available",
   "propstep:66f13e3735db520e6ce4e30a": "Available",
   "1f95ec4a9bb24b3eb102f24416d04d37": "Reserved",
-  "__meta__:listing:155b439807a92663bd237b9cfc4474a829faa4a9b586f501da623229bc316aeb": "Available",
-  "propstep:64c0ef458f8ff90a4a0dba1c": "Available",
+  "__meta__:listing:155b439807a92663bd237b9cfc4474a829faa4a9b586f501da623229bc316aeb": "Reserved",
+  "propstep:64c0ef458f8ff90a4a0dba1c": "Reserved",
   "__meta__:listing:17f2489369b160f6ca738d444c5348d4a85f99e4bbfe29306edb31f2618edd75": "Reserved",
   "propstep:67f64fcbbba3eb36eeb1c1a4": "Reserved",
   "__meta__:listing:3648055c388f635e0bada46ed5c377db1818833d9555cf9954855975ca2625af": "Reserved",
@@ -1439,5 +1438,7 @@
   "__meta__:listing:1cf23d64e463caa1c3f8b9a5033fd1a411048a14b6ad44880c2eb6f619fdd533": "Available",
   "propstep:66f06a0c87dbc9256816af9f": "Available",
   "__meta__:listing:67d39cff593df0870eb7b5d54442460452f91b453d7bc10f2e069dab37e966db": "Available",
-  "norhjem:/ejendomme/roskildevej/roskildevej-33-b-st-101/": "Available"
+  "norhjem:/ejendomme/roskildevej/roskildevej-33-b-st-101/": "Available",
+  "__meta__:listing:1cce5ef57400a74f1b39d58318ed3203a680625b00bf5454d2b321d2d28a5486": "Available",
+  "propstep:6864327a5072bd262ca9a79f": "Available"
 }
