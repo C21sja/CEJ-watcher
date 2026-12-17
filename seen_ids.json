@@ -666,7 +666,7 @@
   "__meta__:baseline:Taurus": "complete",
   "__meta__:baseline:Brikk": "complete",
   "__meta__:readiness:readiness:kobenhavn-dk-origin-review": {
-    "signature": "a656bffb4733b244768bf605df318b5bd1b2baaaab369b26bf26f6478f11d451",
+    "signature": "a0b841c5c45632599a27d52ee6fd16fba49b14ac1d318ce73c67b605bf55db91",
     "registration_closed": false,
     "signals": [
       "home.dk:cooperative_sale:home.dk:1020001269",
@@ -678,6 +678,7 @@
       "www.akutbolig.dk:rent:akutbolig.dk:698198",
       "www.akutbolig.dk:rent:akutbolig.dk:702335",
       "www.akutbolig.dk:rent:akutbolig.dk:729549",
+      "www.akutbolig.dk:rent:akutbolig.dk:730454",
       "www.brikk.dk:cooperative_sale:brikk.dk:redirect",
       "www.nybolig.dk:cooperative_sale:nybolig.dk:property.action"
     ]
