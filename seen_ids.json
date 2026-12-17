@@ -1190,8 +1190,8 @@
   "propstep:682aee97e35abf6f399b2743": "Reserved",
   "__meta__:listing:e9d01f23aabe8edb338a3dd69d500d8d4663796d7bfd755602037b5421261240": "Available",
   "propstep:682aee97e35abf6f399b274f": "Available",
-  "__meta__:listing:a13a13f0aad8b875dc7eeaf3f86e5cacdd325ffbc86d9fbe6cff6414a6c71935": "Available",
-  "propstep:6864326d5072bd262ca9a70d": "Available",
+  "__meta__:listing:a13a13f0aad8b875dc7eeaf3f86e5cacdd325ffbc86d9fbe6cff6414a6c71935": "Reserved",
+  "propstep:6864326d5072bd262ca9a70d": "Reserved",
   "__meta__:listing:891fbcc5833525038c9c77d30e344cb5a92ce8242674a3716a4e9d935d2dc119": "Reserved",
   "propstep:68edfc30bc56665b69b7cf3d": "Reserved",
   "__meta__:listing:e026922021adc2b3801e175e3bccd7d1b14b8dc4804bf17f3f841b843b20a569": "Reserved",
@@ -1440,5 +1440,7 @@
   "__meta__:listing:67d39cff593df0870eb7b5d54442460452f91b453d7bc10f2e069dab37e966db": "Available",
   "norhjem:/ejendomme/roskildevej/roskildevej-33-b-st-101/": "Available",
   "__meta__:listing:1cce5ef57400a74f1b39d58318ed3203a680625b00bf5454d2b321d2d28a5486": "Available",
-  "propstep:6864327a5072bd262ca9a79f": "Available"
+  "propstep:6864327a5072bd262ca9a79f": "Available",
+  "__meta__:listing:45d3e817e01b1bafc2d1f70b9f73be14cd8c09a80fcc0c6fd0b49c702db8e42c": "Available",
+  "propstep:6908baf37ff4b306307d04d7": "Available"
 }
