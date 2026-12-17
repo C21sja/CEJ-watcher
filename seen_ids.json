@@ -666,7 +666,7 @@
   "__meta__:baseline:Taurus": "complete",
   "__meta__:baseline:Brikk": "complete",
   "__meta__:readiness:readiness:kobenhavn-dk-origin-review": {
-    "signature": "a656bffb4733b244768bf605df318b5bd1b2baaaab369b26bf26f6478f11d451",
+    "signature": "a0b841c5c45632599a27d52ee6fd16fba49b14ac1d318ce73c67b605bf55db91",
     "registration_closed": false,
     "signals": [
       "home.dk:cooperative_sale:home.dk:1020001269",
@@ -678,6 +678,7 @@
       "www.akutbolig.dk:rent:akutbolig.dk:698198",
       "www.akutbolig.dk:rent:akutbolig.dk:702335",
       "www.akutbolig.dk:rent:akutbolig.dk:729549",
+      "www.akutbolig.dk:rent:akutbolig.dk:730454",
       "www.brikk.dk:cooperative_sale:brikk.dk:redirect",
       "www.nybolig.dk:cooperative_sale:nybolig.dk:property.action"
     ]
@@ -898,8 +899,8 @@
   "propstep:68d3eb2da8541d5070e85d62": "Reserved",
   "__meta__:listing:c3c3edd38d9b8f0b9323bd8e7eb148fde97241e0df92efa40638d122c6dd533e": "Available",
   "propstep:68d3eb2da8541d5070e85d64": "Available",
-  "__meta__:listing:4219c4f486042d39df807f224e703fe69b9706073e03cf38e7e06f6a5779c11e": "Reserved",
-  "propstep:68d3eb2da8541d5070e85d66": "Reserved",
+  "__meta__:listing:4219c4f486042d39df807f224e703fe69b9706073e03cf38e7e06f6a5779c11e": "Available",
+  "propstep:68d3eb2da8541d5070e85d66": "Available",
   "__meta__:listing:8db52abb26ede41b294a9824e0f6f8cc500dde016c57f9aed28e6d1e9c423dc6": "Reserved",
   "propstep:68d3eb2da8541d5070e85d6c": "Reserved",
   "__meta__:listing:d8c08ff8e633cf497d6201c7dc08d955acffbe7a8d23724cef241eeb210f25dd": "Reserved",
@@ -1211,8 +1212,8 @@
   "propstep:696a3ab27bfa6a3e19840201": "Reserved",
   "600730621597da4fe4b0f84cd6bf9c4d": "Reserved",
   "https://cityapartment.dk/da/cityapartments/gerbrandsvej-2-1-th/": "Available",
-  "__meta__:listing:84a7caf9d2774f6d8e4067fd4d207c4b86f9ca7fb98246e47f71602830f3b962": "Available",
-  "propstep:6864326e5072bd262ca9a715": "Available",
+  "__meta__:listing:84a7caf9d2774f6d8e4067fd4d207c4b86f9ca7fb98246e47f71602830f3b962": "Reserved",
+  "propstep:6864326e5072bd262ca9a715": "Reserved",
   "ef09c4eafcbcdf7c90670dd9e676664b": "Reserved",
   "4d5e17c521104da08ec26928d8a71a84": "Reserved",
   "__meta__:listing:aa6e9c155870d26f331d71508fc2c1ccb6cfcfb0caef59ced4321b66d1db7319": "Available",
