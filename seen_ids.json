@@ -666,7 +666,7 @@
   "__meta__:baseline:Taurus": "complete",
   "__meta__:baseline:Brikk": "complete",
   "__meta__:readiness:readiness:kobenhavn-dk-origin-review": {
-    "signature": "a0b841c5c45632599a27d52ee6fd16fba49b14ac1d318ce73c67b605bf55db91",
+    "signature": "a656bffb4733b244768bf605df318b5bd1b2baaaab369b26bf26f6478f11d451",
     "registration_closed": false,
     "signals": [
       "home.dk:cooperative_sale:home.dk:1020001269",
@@ -678,7 +678,6 @@
       "www.akutbolig.dk:rent:akutbolig.dk:698198",
       "www.akutbolig.dk:rent:akutbolig.dk:702335",
       "www.akutbolig.dk:rent:akutbolig.dk:729549",
-      "www.akutbolig.dk:rent:akutbolig.dk:730454",
       "www.brikk.dk:cooperative_sale:brikk.dk:redirect",
       "www.nybolig.dk:cooperative_sale:nybolig.dk:property.action"
     ]
@@ -1278,8 +1277,8 @@
   "propstep:66f06a1335db520e6cd59578": "Reserved",
   "__meta__:listing:70eea50c792b1dee2c755a9eac8c1fd4096ff53ce49b6acce4e54b45c58f66a8": "Reserved",
   "propstep:66f06a1487dbc9256816b003": "Reserved",
-  "__meta__:listing:e7e255760878fa2442509cd0b5127ac0732ad56d3b2c7ffa27ff943a5d5470fe": "Available",
-  "propstep:67f64fc9bba3eb36eeb1c130": "Available",
+  "__meta__:listing:e7e255760878fa2442509cd0b5127ac0732ad56d3b2c7ffa27ff943a5d5470fe": "Reserved",
+  "propstep:67f64fc9bba3eb36eeb1c130": "Reserved",
   "__meta__:listing:9bcd1be76a7ec22b965e7e8d7387b4293c633d6afa152cf00a30f53b5ceb615e": "Reserved",
   "propstep:6ae092056bae9183a78bf4db": "Reserved",
   "__meta__:listing:3348b99d3759135146d38a9c7cc0f0dad08b37a900b77d0d5824bb9bc822319d": "Available",
@@ -1426,7 +1425,7 @@
   "__meta__:listing:6372b1057144ffc79a0ebb5da60a163f7373d4be0497aae69c469471891ded12": "Reserved",
   "propstep:686432705072bd262ca9a72b": "Reserved",
   "__meta__:listing:4a95eac2ac7c9a1a77002d53956aa7fa1c661f5d7a257dd04b0b3cec293dc94c": "Available",
-  "propstep:6b1a687247e25071aaa8d277": "Available",
+  "propstep:6b1a687247e25071aaa8d277": "Reserved",
   "__meta__:listing:16f63c94496b173fab19c4674a0e7dc0d9fa753ef2f4929cb253df141d64d389": "Available",
   "propstep:6b1a68c00f7a4e13d0f9b808": "Available",
   "__meta__:listing:7a2ee04c4eefe27f0cbbc4f0429f8a1ae7e1815777caec399ee4bc3eff8dd2bd": "Available",
@@ -1443,5 +1442,18 @@
   "__meta__:listing:1cce5ef57400a74f1b39d58318ed3203a680625b00bf5454d2b321d2d28a5486": "Available",
   "propstep:6864327a5072bd262ca9a79f": "Available",
   "__meta__:listing:45d3e817e01b1bafc2d1f70b9f73be14cd8c09a80fcc0c6fd0b49c702db8e42c": "Available",
-  "propstep:6908baf37ff4b306307d04d7": "Available"
+  "propstep:6908baf37ff4b306307d04d7": "Available",
+  "__meta__:listing:a0323a87ec16e713536b3b0f514f06129298df1f257051d5c6399bc3d77fa339": "Reserved",
+  "__meta__:listing:12aa1049649d2e8562391e689ea65b9aeb84b07019c0258880c215e13fb8460c": "Available",
+  "propstep:696a3b157bfa6a3e19840801": "Available",
+  "__meta__:listing:f44be8abfb51dd73e19bcb693bd5559fd4712b2d8e87cfcf5a2fed79affbb280": "Available",
+  "propstep:68edfc30bc56665b69b7cf59": "Available",
+  "__meta__:listing:258e898df878093ecf1a38a8815006d6f1d7fc8957a89e30a629279475431bba": "Available",
+  "propstep:696a3c067bfa6a3e19841c54": "Available",
+  "__meta__:listing:0da816459465c822777ac80370b7baa433dbe145333f229f10feebc994d774ee": "Available",
+  "propstep:696a3c66bf5b1f79d15a5700": "Available",
+  "__meta__:listing:0198c92cc753e8200438b96ebd32cbcde33ebc40294cd0b14cccc2f2a92cd5a4": "Available",
+  "propstep:696a3ba87bfa6a3e198411d7": "Available",
+  "__meta__:listing:63776c1b7ca0d74d35351181fe5582ad0b07deda315ad9a743497b194aa6d6bb": "Available",
+  "propstep:696a35e3fabf8d5150f7b710": "Available"
 }
