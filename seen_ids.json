@@ -862,8 +862,8 @@
   "propstep:68d3eb2aa8541d5070e85c47": "Available",
   "__meta__:listing:1dbf7f7c0f15f7a61c1058f3ef17f02f888c26af6054bee90b70c4364230879a": "Reserved",
   "propstep:68d3eb2aa8541d5070e85c49": "Reserved",
-  "__meta__:listing:22ff04f18396f059cb6e767af3f5b0a6ce4649f95378fd48792dfb97fcace79d": "Available",
-  "propstep:68d3eb2aa8541d5070e85c4b": "Available",
+  "__meta__:listing:22ff04f18396f059cb6e767af3f5b0a6ce4649f95378fd48792dfb97fcace79d": "Reserved",
+  "propstep:68d3eb2aa8541d5070e85c4b": "Reserved",
   "__meta__:listing:f455f526258e7c3d40e029371912ed5102f0e1df785b11c8b86e94750ac7dd34": "Available",
   "propstep:68d3eb2aa8541d5070e85c4d": "Available",
   "__meta__:listing:fe7180588af635137d1c6f09908e9a350456a33fe97cc7a7c98629955547d4f9": "Reserved",
@@ -1457,5 +1457,6 @@
   "__meta__:listing:63776c1b7ca0d74d35351181fe5582ad0b07deda315ad9a743497b194aa6d6bb": "Available",
   "propstep:696a35e3fabf8d5150f7b710": "Available",
   "__meta__:listing:304a0981917253a2ed39da865f02abfb008ea2004b86fc2818b0f89873220bb6": "Available",
-  "propstep:69b1ca08159c1b61ea34c3cb": "Available"
+  "propstep:69b1ca08159c1b61ea34c3cb": "Available",
+  "__meta__:listing:fb0b41cab5c79bcc47f11f1bf006b5dfed470cf1dbd55ff439765eec19c53110": "Available"
 }
