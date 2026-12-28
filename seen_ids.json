@@ -1191,8 +1191,8 @@
   "propstep:682aee97e35abf6f399b2743": "Reserved",
   "__meta__:listing:e9d01f23aabe8edb338a3dd69d500d8d4663796d7bfd755602037b5421261240": "Available",
   "propstep:682aee97e35abf6f399b274f": "Available",
-  "__meta__:listing:a13a13f0aad8b875dc7eeaf3f86e5cacdd325ffbc86d9fbe6cff6414a6c71935": "Reserved",
-  "propstep:6864326d5072bd262ca9a70d": "Reserved",
+  "__meta__:listing:a13a13f0aad8b875dc7eeaf3f86e5cacdd325ffbc86d9fbe6cff6414a6c71935": "Available",
+  "propstep:6864326d5072bd262ca9a70d": "Available",
   "__meta__:listing:891fbcc5833525038c9c77d30e344cb5a92ce8242674a3716a4e9d935d2dc119": "Reserved",
   "propstep:68edfc30bc56665b69b7cf3d": "Reserved",
   "__meta__:listing:e026922021adc2b3801e175e3bccd7d1b14b8dc4804bf17f3f841b843b20a569": "Reserved",
@@ -1201,8 +1201,8 @@
   "propstep:696a3beebf5b1f79d15a4e05": "Reserved",
   "__meta__:listing:0cdd95b4a4623d070169377d2f5b9419130b34e979d96bd3203c0b6ae8508e5a": "Reserved",
   "propstep:696a3c167bfa6a3e19841d2d": "Reserved",
-  "__meta__:listing:f6110f584f7887025fc81f69f3e577dca4bcad57cf6e928f91ffa4efb3b219f4": "Available",
-  "propstep:682aee97e35abf6f399b2731": "Available",
+  "__meta__:listing:f6110f584f7887025fc81f69f3e577dca4bcad57cf6e928f91ffa4efb3b219f4": "Reserved",
+  "propstep:682aee97e35abf6f399b2731": "Reserved",
   "6598100068eb44beab8d7894e489c0a7": "Reserved",
   "__meta__:listing:9de53e8d039c36391583b9f4608a476b9eb07c95872e4917bd4fc154c6109e5e": "Reserved",
   "propstep:696a3c637bfa6a3e19842301": "Reserved",
@@ -1463,5 +1463,7 @@
   "__meta__:listing:47e5728ea9eb123aa478d7ccce87ea3d288d7cb0e1f7764d5157d3dfb0988f10": "Available",
   "taurus:29107": "Available",
   "__meta__:listing:fc0982ccee3805d208ac4c0c8fcb208a139eda0d446a6f85de25e7158f50f468": "Available",
-  "taurus:29100": "Available"
+  "taurus:29100": "Available",
+  "__meta__:listing:6e00c191b13f2590ed7338dda5f8017cc78dcc057906b2b7894e8109cd16db96": "Available",
+  "norhjem:/ejendomme/noerrebrogade/noerrebrogade-32-c-1-tv/": "Available"
 }
