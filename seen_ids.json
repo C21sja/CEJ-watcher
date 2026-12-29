@@ -907,8 +907,8 @@
   "propstep:68d3eb2da8541d5070e85d57": "Reserved",
   "__meta__:listing:ab9858c85a0fd995fd88a80e481cb68f9c950e10c9e2a04dbff4ef6d8d02bd9e": "Reserved",
   "propstep:68d3eb2ca8541d5070e85d03": "Reserved",
-  "__meta__:listing:20b8ab8ddb7c05cb3008f322f23f6e2212cbde98147bdbecc06db7aa12b599ee": "Reserved",
-  "propstep:68d3eb2da8541d5070e85d60": "Reserved",
+  "__meta__:listing:20b8ab8ddb7c05cb3008f322f23f6e2212cbde98147bdbecc06db7aa12b599ee": "Available",
+  "propstep:68d3eb2da8541d5070e85d60": "Available",
   "__meta__:listing:7cecfd1667252dfd5280a8838d353eb0b14fb29f96bff13b3834ee816f1a543d": "Available",
   "propstep:68d3eb2ca8541d5070e85d06": "Available",
   "__meta__:listing:27e27b83ac0d1fd5b1a6cc757c68ccee748cc609cc439eaff74bc95baa8f92e5": "Reserved",
@@ -1415,8 +1415,8 @@
   "propstep:64c0ef458f8ff90a4a0dba16": "Available",
   "__meta__:listing:3f1a2c7bc7b1872d59350719d7690ca85629851e3e13ba711bdf09c633683ab7": "Reserved",
   "propstep:696a3bf67bfa6a3e19841b31": "Reserved",
-  "__meta__:listing:0990a3b9d535bc16361837d0adc09aba035dc135efb5e9031445a7ca69f9bed2": "Available",
-  "propstep:6908baf37ff4b306307d04c8": "Available",
+  "__meta__:listing:0990a3b9d535bc16361837d0adc09aba035dc135efb5e9031445a7ca69f9bed2": "Reserved",
+  "propstep:6908baf37ff4b306307d04c8": "Reserved",
   "__meta__:listing:de1a22db7de8cafd8f63a7727cd95b8ae88f76555d35393acd9ffdd9c4c21822": "Available",
   "propstep:67f64fcabba3eb36eeb1c196": "Available",
   "__meta__:listing:3747f1c1635bb2af20e82a43c3de468b2b0fcc20548ec60964993187fdbc9de8": "Available",
@@ -1467,5 +1467,7 @@
   "__meta__:listing:6e00c191b13f2590ed7338dda5f8017cc78dcc057906b2b7894e8109cd16db96": "Available",
   "norhjem:/ejendomme/noerrebrogade/noerrebrogade-32-c-1-tv/": "Available",
   "__meta__:listing:ba97a7471c9e98f7b28d42e8b36b5aded16762b23b70726e854a7537515195d8": "Available",
-  "norhjem:/ejendomme/noerrebrogade/noerrebrogade-32-c-5-mf/": "Available"
+  "norhjem:/ejendomme/noerrebrogade/noerrebrogade-32-c-5-mf/": "Available",
+  "__meta__:listing:cfba8fbbb636f15b022489c44861b292d78451ac2e89bc7c7c985ce5f71fe300": "Available",
+  "propstep:64998b572d7acc357eb0b63c": "Available"
 }
