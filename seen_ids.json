@@ -666,7 +666,7 @@
   "__meta__:baseline:Taurus": "complete",
   "__meta__:baseline:Brikk": "complete",
   "__meta__:readiness:readiness:kobenhavn-dk-origin-review": {
-    "signature": "c988674ff48d680f26ced0d4251d10f615ad0aa9e4981fbff0a4e761be89ef7c",
+    "signature": "7558eeda567f1c816a28cd3d16254adb921f21f4d05ff587ac877743dcb0da4d",
     "registration_closed": false,
     "signals": [
       "home.dk:cooperative_sale:home.dk:1020001269",
@@ -677,7 +677,6 @@
       "www.akutbolig.dk:rent:akutbolig.dk:649115",
       "www.akutbolig.dk:rent:akutbolig.dk:698198",
       "www.akutbolig.dk:rent:akutbolig.dk:702335",
-      "www.akutbolig.dk:rent:akutbolig.dk:730454",
       "www.akutbolig.dk:rent:akutbolig.dk:734366",
       "www.brikk.dk:cooperative_sale:brikk.dk:redirect",
       "www.nybolig.dk:cooperative_sale:nybolig.dk:property.action"
@@ -1232,8 +1231,8 @@
   "https://cityapartment.dk/da/cityapartments/finsensvej-37d-1-th/": "Available",
   "__meta__:listing:28d84849a376e0146b52a6707303c1ae007026daf44dd9ec4911aaea43258fcc": "Reserved",
   "propstep:68edfc2fbc56665b69b7cf23": "Reserved",
-  "__meta__:listing:2dc0409fdb3b4429a53d738d9ab0a0827c1f17f2077fac0361f27bdd53bb4158": "Available",
-  "propstep:69b1ca0849a01c62fc13c512": "Available",
+  "__meta__:listing:2dc0409fdb3b4429a53d738d9ab0a0827c1f17f2077fac0361f27bdd53bb4158": "Reserved",
+  "propstep:69b1ca0849a01c62fc13c512": "Reserved",
   "__meta__:listing:5935ffe84d8d79e4a4f389d96446978de4d846c7d8882d94b4cfe9d1a1d8815c": "Available",
   "propstep:68edfc2fbc56665b69b7cf2f": "Available",
   "__meta__:listing:c5d1f823e6c0e866245322e65a69c641ee300289717ea2c631479043a3733ecb": "Available",
@@ -1383,8 +1382,8 @@
   "propstep:68d3eb28a8541d5070e85bbb": "Available",
   "__meta__:listing:48f117175e7e094032a98981806ca02c1a4d7aeabf09bb0dc1cea1c37356b754": "Available",
   "propstep:69b1ca06159c1b61ea34c3a1": "Available",
-  "__meta__:listing:7e4e1daae013d646adb701cb247b35da14c37ab4f26640cf7d55b1a79ef37b3c": "Available",
-  "propstep:66f06a1987dbc9256816b040": "Available",
+  "__meta__:listing:7e4e1daae013d646adb701cb247b35da14c37ab4f26640cf7d55b1a79ef37b3c": "Reserved",
+  "propstep:66f06a1987dbc9256816b040": "Reserved",
   "__meta__:listing:c74e169c34264e239f794d1d8f6a92267229b7169d7f9e9f6038fdaeb94472ec": "Available",
   "propstep:64998dcdbaacbe5355e5f6d2": "Available",
   "__meta__:listing:eb5a1450b4c3e87ba3c47c18a82c2340eb0d2165c904cacfef60c34a1fad4927": "Reserved",
